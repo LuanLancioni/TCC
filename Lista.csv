@@ -1,0 +1,8 @@
+﻿Nome,Quantidade,Componente
+"U1",1," Arduino Uno R3"
+"SERVO1, SERVO2",2,"Posicional Micro servo"
+"R1, R2, R3",3,"200 Ω Resistor"
+"S1, S2, S3",3," Botão"
+"BAT3",1," Bateria 9V"
+"M3",1," Motor CC"
+"U5",1," Acionador de motor de ponte H"
